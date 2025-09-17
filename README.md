@@ -72,6 +72,10 @@ lib/
 - Consider swapping the in-memory rate limiter and session store for a durable service such as Upstash Redis.
 - If you enable the Next.js Image component, configure `next.config.mjs` `images` settings or serve files from a trusted origin.
 
+## License
+- MIT License (see `LICENSE`)
+
 ## Resources
 - Spec and roadmap: `Spec.md`
 - Developer notes and future improvements: `DEV.md`
+
